@@ -8,3 +8,6 @@ Day-to-day progress notes.
 ## 2025-07-03
 - file_organizer working. Handles 5 categories, skips hidden files
 
+## 2025-07-09
+- Fixed edge case in expense_tracker when JSON file is empty/corrupt
+
