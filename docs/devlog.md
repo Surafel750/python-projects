@@ -11,3 +11,6 @@ Day-to-day progress notes.
 ## 2025-07-09
 - Fixed edge case in expense_tracker when JSON file is empty/corrupt
 
+## 2025-07-14
+- password_generator: switched to secrets module for cryptographic safety
+
