@@ -14,3 +14,6 @@ Day-to-day progress notes.
 ## 2025-07-14
 - password_generator: switched to secrets module for cryptographic safety
 
+## 2025-07-21
+- web_scraper: added timeout + retry. Handles sites that throttle requests
+
