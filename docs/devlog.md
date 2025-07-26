@@ -17,3 +17,6 @@ Day-to-day progress notes.
 ## 2025-07-21
 - web_scraper: added timeout + retry. Handles sites that throttle requests
 
+## 2025-07-26
+- Researching OpenWeatherMap API for weather CLI. Free tier = 60 calls/min
+
