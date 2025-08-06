@@ -23,3 +23,6 @@ Day-to-day progress notes.
 ## 2025-08-01
 - Added type hints to file_organizer.py. Makes IDE autocomplete much better
 
+## 2025-08-06
+- Updated requirements.txt. Pinned versions for reproducibility
+
