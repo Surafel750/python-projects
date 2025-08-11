@@ -26,3 +26,6 @@ Day-to-day progress notes.
 ## 2025-08-06
 - Updated requirements.txt. Pinned versions for reproducibility
 
+## 2025-08-11
+- todo_cli: added priority levels. colour-coded output (red/yellow/green)
+
