@@ -29,3 +29,6 @@ Day-to-day progress notes.
 ## 2025-08-11
 - todo_cli: added priority levels. colour-coded output (red/yellow/green)
 
+## 2025-08-19
+- qr_generator: error_correction=H means QR still works at 30% damage
+
