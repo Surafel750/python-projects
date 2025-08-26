@@ -32,3 +32,6 @@ Day-to-day progress notes.
 ## 2025-08-19
 - qr_generator: error_correction=H means QR still works at 30% damage
 
+## 2025-08-26
+- Added docstrings to all scripts. Consistent format for readability
+
