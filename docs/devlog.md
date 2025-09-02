@@ -35,3 +35,6 @@ Day-to-day progress notes.
 ## 2025-08-26
 - Added docstrings to all scripts. Consistent format for readability
 
+## 2025-09-02
+- Semester started. Setting daily coding goals: 1 commit minimum per day
+
