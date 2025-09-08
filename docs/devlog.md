@@ -38,3 +38,6 @@ Day-to-day progress notes.
 ## 2025-09-02
 - Semester started. Setting daily coding goals: 1 commit minimum per day
 
+## 2025-09-08
+- Started text_analyzer. word count, unique words, reading time estimate
+
