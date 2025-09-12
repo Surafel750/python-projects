@@ -41,3 +41,6 @@ Day-to-day progress notes.
 ## 2025-09-08
 - Started text_analyzer. word count, unique words, reading time estimate
 
+## 2025-09-12
+- text_analyzer: added top-keyword frequency with bar chart in terminal
+
