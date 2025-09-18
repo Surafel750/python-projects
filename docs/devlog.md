@@ -44,3 +44,6 @@ Day-to-day progress notes.
 ## 2025-09-12
 - text_analyzer: added top-keyword frequency with bar chart in terminal
 
+## 2025-09-18
+- unit_converter: supports length, weight, speed, temperature. Tested with F to C
+
