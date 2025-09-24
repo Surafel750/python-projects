@@ -47,3 +47,6 @@ Day-to-day progress notes.
 ## 2025-09-18
 - unit_converter: supports length, weight, speed, temperature. Tested with F to C
 
+## 2025-09-24
+- Fixed web_scraper: some sites need specific Accept headers to avoid 406
+
