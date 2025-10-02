@@ -50,3 +50,6 @@ Day-to-day progress notes.
 ## 2025-09-24
 - Fixed web_scraper: some sites need specific Accept headers to avoid 406
 
+## 2025-10-02
+- pomodoro_timer: configurable work/break lengths via CLI args
+
