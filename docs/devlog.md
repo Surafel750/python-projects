@@ -53,3 +53,6 @@ Day-to-day progress notes.
 ## 2025-10-02
 - pomodoro_timer: configurable work/break lengths via CLI args
 
+## 2025-10-08
+- batch_rename: --dry-run mode shows changes before applying. Very useful
+
