@@ -56,3 +56,6 @@ Day-to-day progress notes.
 ## 2025-10-08
 - batch_rename: --dry-run mode shows changes before applying. Very useful
 
+## 2025-10-13
+- Fixed file_organizer: now handles readonly files gracefully
+
