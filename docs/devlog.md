@@ -59,3 +59,6 @@ Day-to-day progress notes.
 ## 2025-10-13
 - Fixed file_organizer: now handles readonly files gracefully
 
+## 2025-10-20
+- csv_analyzer: added numeric column detection. Auto-picks mean/std vs frequency
+
