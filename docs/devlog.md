@@ -62,3 +62,6 @@ Day-to-day progress notes.
 ## 2025-10-20
 - csv_analyzer: added numeric column detection. Auto-picks mean/std vs frequency
 
+## 2025-10-24
+- Learning about context managers in Python. Will refactor file scripts
+
