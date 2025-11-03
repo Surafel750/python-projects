@@ -65,3 +65,6 @@ Day-to-day progress notes.
 ## 2025-10-24
 - Learning about context managers in Python. Will refactor file scripts
 
+## 2025-11-03
+- text_analyzer: added sentence count and average sentence length
+
