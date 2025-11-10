@@ -68,3 +68,6 @@ Day-to-day progress notes.
 ## 2025-11-03
 - text_analyzer: added sentence count and average sentence length
 
+## 2025-11-10
+- pomodoro: added session counter. Shows total completed sessions at exit
+
