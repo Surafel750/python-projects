@@ -71,3 +71,6 @@ Day-to-day progress notes.
 ## 2025-11-10
 - pomodoro: added session counter. Shows total completed sessions at exit
 
+## 2025-11-14
+- unit_converter: added knots and nautical miles. Useful for geography class
+
