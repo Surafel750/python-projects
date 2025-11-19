@@ -74,3 +74,6 @@ Day-to-day progress notes.
 ## 2025-11-14
 - unit_converter: added knots and nautical miles. Useful for geography class
 
+## 2025-11-19
+- Refactored expense_tracker: moved data parsing to a helper function
+
