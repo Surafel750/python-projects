@@ -77,3 +77,6 @@ Day-to-day progress notes.
 ## 2025-11-19
 - Refactored expense_tracker: moved data parsing to a helper function
 
+## 2025-11-24
+- csv_analyzer: handles CSV files with BOM encoding (Windows exports)
+
