@@ -80,3 +80,6 @@ Day-to-day progress notes.
 ## 2025-11-24
 - csv_analyzer: handles CSV files with BOM encoding (Windows exports)
 
+## 2025-11-28
+- Started studying data structures. Will add DSA practice to python-projects
+
