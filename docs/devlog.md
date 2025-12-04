@@ -83,3 +83,6 @@ Day-to-day progress notes.
 ## 2025-11-28
 - Started studying data structures. Will add DSA practice to python-projects
 
+## 2025-12-04
+- Added --help flag to todo_cli. Shows usage instructions
+
