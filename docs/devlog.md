@@ -86,3 +86,6 @@ Day-to-day progress notes.
 ## 2025-12-04
 - Added --help flag to todo_cli. Shows usage instructions
 
+## 2025-12-15
+- Semester done! Will work on bigger Python projects during break
+
