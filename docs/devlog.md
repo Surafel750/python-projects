@@ -89,3 +89,6 @@ Day-to-day progress notes.
 ## 2025-12-15
 - Semester done! Will work on bigger Python projects during break
 
+## 2025-12-27
+- Break project: reading Clean Code. Applying single-responsibility principle
+
