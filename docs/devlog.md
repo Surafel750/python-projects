@@ -92,3 +92,6 @@ Day-to-day progress notes.
 ## 2025-12-27
 - Break project: reading Clean Code. Applying single-responsibility principle
 
+## 2026-01-02
+- New year goals: finish unit_converter, start data analysis scripts
+
