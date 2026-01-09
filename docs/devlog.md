@@ -95,3 +95,6 @@ Day-to-day progress notes.
 ## 2026-01-02
 - New year goals: finish unit_converter, start data analysis scripts
 
+## 2026-01-09
+- pomodoro_timer: added SIGINT handler. Ctrl+C shows session summary before exit
+
