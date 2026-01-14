@@ -98,3 +98,6 @@ Day-to-day progress notes.
 ## 2026-01-09
 - pomodoro_timer: added SIGINT handler. Ctrl+C shows session summary before exit
 
+## 2026-01-14
+- Learned about Python generators. Could refactor csv_analyzer to stream large files
+
