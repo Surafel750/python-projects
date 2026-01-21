@@ -101,3 +101,6 @@ Day-to-day progress notes.
 ## 2026-01-14
 - Learned about Python generators. Could refactor csv_analyzer to stream large files
 
+## 2026-01-21
+- Started working on text_analyzer readability score (Flesch-Kincaid)
+
