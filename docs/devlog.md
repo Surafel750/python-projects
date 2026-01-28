@@ -104,3 +104,6 @@ Day-to-day progress notes.
 ## 2026-01-21
 - Started working on text_analyzer readability score (Flesch-Kincaid)
 
+## 2026-01-28
+- batch_rename: added --case snake option. Converts 'My File.txt' → 'my_file.txt'
+
