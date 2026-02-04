@@ -107,3 +107,6 @@ Day-to-day progress notes.
 ## 2026-01-28
 - batch_rename: added --case snake option. Converts 'My File.txt' → 'my_file.txt'
 
+## 2026-02-04
+- csv_analyzer handles quoted fields with commas. Was breaking on address columns
+
