@@ -110,3 +110,6 @@ Day-to-day progress notes.
 ## 2026-02-04
 - csv_analyzer handles quoted fields with commas. Was breaking on address columns
 
+## 2026-02-10
+- Wrote unit tests for password_generator. All edge cases passing
+
