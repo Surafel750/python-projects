@@ -116,3 +116,6 @@ Day-to-day progress notes.
 ## 2026-02-16
 - text_analyzer: reading time now uses 200 WPM (research shows it's more accurate)
 
+## 2026-02-22
+- csv_analyzer: added missing value percentage per column
+
