@@ -119,3 +119,6 @@ Day-to-day progress notes.
 ## 2026-02-22
 - csv_analyzer: added missing value percentage per column
 
+## 2026-03-02
+- semester project: building a student grade tracker CLI in Python
+
