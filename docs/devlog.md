@@ -122,3 +122,6 @@ Day-to-day progress notes.
 ## 2026-03-02
 - semester project: building a student grade tracker CLI in Python
 
+## 2026-03-08
+- csv_analyzer: can now export summary to a new CSV file
+
