@@ -125,3 +125,6 @@ Day-to-day progress notes.
 ## 2026-03-08
 - csv_analyzer: can now export summary to a new CSV file
 
+## 2026-03-12
+- batch_rename: preview table now shows old and new name side by side
+
