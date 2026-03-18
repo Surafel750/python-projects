@@ -128,3 +128,6 @@ Day-to-day progress notes.
 ## 2026-03-12
 - batch_rename: preview table now shows old and new name side by side
 
+## 2026-03-18
+- Learning about decorators. Added @timer decorator to measure script execution time
+
