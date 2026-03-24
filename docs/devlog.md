@@ -131,3 +131,6 @@ Day-to-day progress notes.
 ## 2026-03-18
 - Learning about decorators. Added @timer decorator to measure script execution time
 
+## 2026-03-24
+- Refactored all scripts to use argparse for consistent CLI interface
+
