@@ -134,3 +134,6 @@ Day-to-day progress notes.
 ## 2026-03-24
 - Refactored all scripts to use argparse for consistent CLI interface
 
+## 2026-03-30
+- fixed weather_cli: handle missing 'feels_like' key in API response
+
