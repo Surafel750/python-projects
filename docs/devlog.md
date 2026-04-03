@@ -137,3 +137,6 @@ Day-to-day progress notes.
 ## 2026-03-30
 - fixed weather_cli: handle missing 'feels_like' key in API response
 
+## 2026-04-03
+- csv_analyzer: correlation matrix for numeric columns (numpy)
+
