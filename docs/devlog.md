@@ -140,3 +140,6 @@ Day-to-day progress notes.
 ## 2026-04-03
 - csv_analyzer: correlation matrix for numeric columns (numpy)
 
+## 2026-04-09
+- todo_cli: added due-date support. Overdue tasks shown in red
+
