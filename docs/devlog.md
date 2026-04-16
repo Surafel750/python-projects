@@ -143,3 +143,6 @@ Day-to-day progress notes.
 ## 2026-04-09
 - todo_cli: added due-date support. Overdue tasks shown in red
 
+## 2026-04-16
+- unit_converter: added area units (m², ft², acres, hectares)
+
