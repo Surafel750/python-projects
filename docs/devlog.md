@@ -146,3 +146,6 @@ Day-to-day progress notes.
 ## 2026-04-16
 - unit_converter: added area units (m², ft², acres, hectares)
 
+## 2026-04-23
+- batch_rename: --extension flag to change file extensions in bulk
+
