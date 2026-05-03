@@ -149,3 +149,6 @@ Day-to-day progress notes.
 ## 2026-04-23
 - batch_rename: --extension flag to change file extensions in bulk
 
+## 2026-05-03
+- csv_analyzer: added bar chart export using matplotlib
+
