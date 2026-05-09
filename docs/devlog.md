@@ -152,3 +152,6 @@ Day-to-day progress notes.
 ## 2026-05-03
 - csv_analyzer: added bar chart export using matplotlib
 
+## 2026-05-09
+- text_analyzer: added sentiment detection (basic positive/negative word count)
+
