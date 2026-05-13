@@ -155,3 +155,6 @@ Day-to-day progress notes.
 ## 2026-05-09
 - text_analyzer: added sentiment detection (basic positive/negative word count)
 
+## 2026-05-13
+- Refactored all scripts to return exit code 1 on error (good CLI practice)
+
