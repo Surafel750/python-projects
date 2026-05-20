@@ -158,3 +158,6 @@ Day-to-day progress notes.
 ## 2026-05-13
 - Refactored all scripts to return exit code 1 on error (good CLI practice)
 
+## 2026-05-20
+- All scripts: replaced print() with logging module. Levels: DEBUG/INFO/ERROR
+
