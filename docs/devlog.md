@@ -161,3 +161,6 @@ Day-to-day progress notes.
 ## 2026-05-20
 - All scripts: replaced print() with logging module. Levels: DEBUG/INFO/ERROR
 
+## 2026-05-27
+- pomodoro: long break after 4 sessions configurable via LONG_BREAK env var
+
