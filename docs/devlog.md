@@ -164,3 +164,6 @@ Day-to-day progress notes.
 ## 2026-05-27
 - pomodoro: long break after 4 sessions configurable via LONG_BREAK env var
 
+## 2026-06-02
+- End of year project: data pipeline in Python. Uses CSV→transform→JSON
+
