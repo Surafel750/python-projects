@@ -167,3 +167,6 @@ Day-to-day progress notes.
 ## 2026-06-02
 - End of year project: data pipeline in Python. Uses CSV→transform→JSON
 
+## 2026-06-09
+- csv_analyzer: output now colour-coded for quick visual scanning
+
