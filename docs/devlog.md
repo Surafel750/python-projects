@@ -170,3 +170,6 @@ Day-to-day progress notes.
 ## 2026-06-09
 - csv_analyzer: output now colour-coded for quick visual scanning
 
+## 2026-06-14
+- batch_rename: handles filenames with spaces and unicode correctly
+
